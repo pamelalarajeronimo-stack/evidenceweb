@@ -1,0 +1,73 @@
+/* ==========================================
+   SABER 2 - ESTILO PRO VERDE + NEGRO
+========================================== */
+
+
+/* INTRO */
+.intro-box {
+    background: rgba(15, 23, 42, 0.95);
+    padding: 25px;
+    border-left: 6px solid #00E676;
+    border-radius: 16px;
+    color: #E5E7EB;
+}
+
+/* TITULOS */
+.section-title,
+.highlight-box h2 {
+    color: #00E676;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+
+
+/* TEXTO */
+p {
+    color: #D1D5DB;
+    line-height: 1.7;
+}
+
+/* CAJAS DESTACADAS */
+.highlight-box {
+    background: rgba(0, 230, 118, 0.08);
+    border-left: 5px solid #00E676;
+    padding: 20px;
+    border-radius: 14px;
+}
+
+/* LISTAS */
+.tech-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.tech-list li {
+    padding: 6px 0;
+    color: #D1D5DB;
+}
+
+.tech-list li::before {
+    content: "✔";
+    color: #00E676;
+    margin-right: 8px;
+}
+
+/* IMÁGENES */
+.img-box {
+    background: rgba(15, 23, 42, 0.9);
+    padding: 12px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.img-box img {
+    border-radius: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .intro-box, .highlight-box {
+        padding: 18px;
+    }
+}

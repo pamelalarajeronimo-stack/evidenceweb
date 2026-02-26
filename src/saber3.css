@@ -1,0 +1,134 @@
+/* ==========================================
+   SABER 3 - FRAMEWORKS Y API
+   ESTILO PRO VERDE + NEGRO
+========================================== */
+
+/* FONDO GENERAL */
+body {
+    background: #0f172a;
+}
+
+
+/* HERO */
+.hero-section {
+    background: linear-gradient(135deg, #020617, #022C22);
+    border-bottom: 1px solid rgba(0, 230, 118, 0.15);
+}
+
+.hero-section h1 {
+    color: #fff;
+    font-weight: 700;
+}
+
+.hero-section p {
+    color: #9CA3AF;
+}
+
+/* INTRO */
+.intro-box {
+    background: rgba(15, 23, 42, 0.95);
+    padding: 25px;
+    border-left: 6px solid #00E676;
+    border-radius: 16px;
+    color: #E5E7EB;
+}
+
+/* TITULOS */
+.section-title,
+.highlight-box h2 {
+    color: #00E676;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* TEXTO GENERAL */
+p {
+    color: #D1D5DB;
+    line-height: 1.7;
+}
+
+/* CAJAS DESTACADAS */
+.highlight-box {
+    background: rgba(0, 230, 118, 0.08);
+    border-left: 5px solid #00E676;
+    padding: 25px;
+    border-radius: 16px;
+}
+
+/* CARDS FRAMEWORKS */
+.card {
+    background: #111827;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 18px;
+    transition: all 0.3s ease;
+}
+
+.card-title {
+    color: #00E676;
+}
+
+.card-text {
+    color: #D1D5DB;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 230, 118, 0.2);
+}
+
+/* BADGES */
+.badge {
+    background-color: #00E676 !important;
+    color: #0f172a !important;
+    font-weight: 600;
+    border-radius: 50px;
+    padding: 6px 12px;
+}
+
+/* PROCESO (cards pequeñas) */
+.card h5 {
+    color: #00E676;
+    font-weight: 600;
+}
+
+/* LISTAS */
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    color: #D1D5DB;
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: #0f172a;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    color: #9CA3AF;
+}
+
+/* IMÁGENES */
+.img-box {
+    background: rgba(15, 23, 42, 0.9);
+    padding: 12px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.img-box img {
+    border-radius: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .intro-box,
+    .highlight-box {
+        padding: 18px;
+    }
+
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+}

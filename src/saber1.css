@@ -1,0 +1,112 @@
+/* ==========================================
+   SABER 1 - ESTILO PRO VERDE + NEGRO
+   EvidenceWeb - UI Premium
+========================================== */
+
+/* HERO */
+.hero-section {
+    background: linear-gradient(135deg, #020617, #022C22);
+    border-bottom: 1px solid rgba(0, 230, 118, 0.15);
+}
+
+/* CONTENEDOR PRINCIPAL */
+main {
+    color: #E5E7EB;
+}
+
+/* TARJETA INTRO */
+.content-card {
+    background: rgba(15, 23, 42, 0.95);
+    border-left: 6px solid #00E676;
+    border-radius: 18px;
+    color: #E5E7EB;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+/* TEXTO CITA */
+.content-card .lead {
+    color: #9CA3AF;
+    font-style: italic;
+}
+
+/* TITULOS */
+h1, h2, h3, h4 {
+    color: #00E676;
+    letter-spacing: 0.5px;
+}
+
+/* PARRAFOS */
+p {
+    color: #D1D5DB;
+}
+
+/* SECCION MASHUP */
+.mashup-box {
+    background: rgba(0, 230, 118, 0.08);
+    color: #E5E7EB;
+    border-left: 5px solid #00E676;
+    padding: 18px;
+    border-radius: 14px;
+}
+
+/* LISTAS */
+ul li {
+    color: #D1D5DB;
+    margin-bottom: 6px;
+}
+
+/* CÓDIGO (XML, SOAP...) */
+code {
+    background: rgba(0, 230, 118, 0.15);
+    color: #00E676;
+    padding: 3px 7px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* IMAGENES */
+.img-container {
+    background: rgba(15, 23, 42, 0.9);
+    padding: 12px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.img-container img {
+    border-radius: 14px;
+}
+
+/* BOTONES */
+.btn-outline-success {
+    border-color: #00E676;
+    color: #00E676;
+    font-weight: 600;
+}
+
+.btn-outline-success:hover {
+    background: #00E676;
+    color: #000;
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,230,118,0.35);
+}
+
+/* SEPARADORES */
+hr {
+    border-color: rgba(0,230,118,0.15);
+}
+
+/* FOOTER */
+.footer {
+    background: #020617;
+    border-top: 1px solid rgba(0,230,118,0.15);
+    color: #9CA3AF;
+}
+
+/* RESPONSIVE AJUSTES */
+@media (max-width: 768px) {
+    .content-card {
+        padding: 25px;
+        font-size: 1rem;
+    }
+}
